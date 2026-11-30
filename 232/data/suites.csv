@@ -1,0 +1,26 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  As a user of the OrangeHRM system
+  I want to log into the application using my credentials
+  So that I can access the HR management features","3060","Login failed with invalid credential","","2026-11-30","passed","2026-11-30","","Login to OrangeHRM Dashboard","Login failed with invalid credential",""
+"","25018","Validate error for duplicate Employee ID","","2026-11-30","passed","2026-11-30","","Add Employe on PIM Module","Validate error for duplicate Employee ID",""
+"","36439","Successfully create login details with enabled status","","2026-11-30","passed","2026-11-30","","Add Employe on PIM Module","Successfully create login details with enabled status",""
+"","43409","Successfully create login details with enabled status","","2026-11-30","passed","2026-11-30","","Add Employe on PIM Module","Successfully create login details with enabled status",""
+"","37464","Validate error when passwords do not match","","2026-11-30","passed","2026-11-30","","Add Employe on PIM Module","Validate error when passwords do not match",""
+"","5283","Check total data with default pagination","","2026-11-30","passed","2026-11-30","","Check List Employe on PIM Module","Check total data with default pagination",""
+"","51792","Successfully create login details with disabled status","","2026-11-30","broken","2026-11-30","","Add Employe on PIM Module","Successfully create login details with disabled status",""
+"  As a user of the OrangeHRM system
+  I want to log into the application using my credentials
+  So that I can access the HR management features","2976","Login failed with invalid credential","","2026-11-30","passed","2026-11-30","","Login to OrangeHRM Dashboard","Login failed with invalid credential",""
+"","6967","find employee with current and include past employee","","2026-11-30","passed","2026-11-30","","Check List Employe on PIM Module","find employee with current and include past employee",""
+"","29421","Add a new employee with minimum required fields and a unique manual ID","","2026-11-30","passed","2026-11-30","","Add Employe on PIM Module","Add a new employee with minimum required fields and a unique manual ID",""
+"  As a user of the OrangeHRM system
+  I want to log into the application using my credentials
+  So that I can access the HR management features","3141","Login failed with invalid credential","","2026-11-30","passed","2026-11-30","","Login to OrangeHRM Dashboard","Login failed with invalid credential",""
+"","21603","Validate error when photo file size exceeds the limit","","2026-11-30","passed","2026-11-30","","Add Employe on PIM Module","Validate error when photo file size exceeds the limit",""
+"","6920","find employee with partial name","","2026-11-30","passed","2026-11-30","","Check List Employe on PIM Module","find employee with partial name",""
+"","33341","Validate error when First Name is empty","","2026-11-30","passed","2026-11-30","","Add Employe on PIM Module","Validate error when First Name is empty",""
+"","27178","Add a new employee using only mandatory fields","","2026-11-30","failed","2026-11-30","","Add Employe on PIM Module","Add a new employee using only mandatory fields",""
+"","21938","Search employee name without record data","","2026-11-30","passed","2026-11-30","","Check List Employe on PIM Module","Search employee name without record data",""
+"  As a user of the OrangeHRM system
+  I want to log into the application using my credentials
+  So that I can access the HR management features","3413","Successful login with valid credentials","","2026-11-30","passed","2026-11-30","","Login to OrangeHRM Dashboard","Successful login with valid credentials",""
